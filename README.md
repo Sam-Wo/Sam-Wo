@@ -19,7 +19,7 @@ I pre-register analyses where I can and publish the result either way.
 | [**ESCAPE atlas**](https://github.com/Sam-Wo/escape-atlas) | Single-cell atlas of therapy resistance split by origin: pre-existing selection vs. induced plasticity. Lineage-barcoded data show clonal identity predicts survival, and different drug classes select the same survivors. |
 | [**Aegis**](https://github.com/Sam-Wo/aegis) | Target safety atlas for ADCs. Plots any surface protein across healthy-tissue cell types against proliferation, so targets on dividing cells in dose-limiting organs stand out. |
 | [**Tahoe-100M drug effect**](https://github.com/Sam-Wo/tahoe-100m-drug-effect) | Mines the Tahoe-100M perturbation atlas for drugs that shift surface-antigen expression, cross-referenced with drug sensitivity and normal-tissue safety. |
-| [**pplot**](https://github.com/Sam-Wo/pplot) | No-code plotting for bench scientists, fully client-side: dose-response fitting, Kaplan-Meier, volcano, PCA and slide-ready export. TypeScript. |
+| [**pplot**](https://github.com/Sam-Wo/pplot) | No-code plotting for bench scientists, fully client-side: dose-response fitting, Kaplan-Meier, volcano, PCA and slide-ready export. TypeScript. [Try it live](https://sam-wo.github.io/pplot/). |
 
 **In progress:** [cellpaint-encoder](https://github.com/Sam-Wo/cellpaint-encoder), a self-supervised ViT (DINO) for 5-channel Cell Painting images with a hand-written PyTorch training loop.
 
