@@ -31,4 +31,4 @@ I pre-register analyses where I can and publish the result either way.
 
 ### Side projects
 
-[Calm Feed](https://github.com/Sam-Wo/calm-feed) (ragebait filter for social feeds), [Bookster](https://github.com/Sam-Wo/bookster) (LLM summaries and narration of public-domain books), [Anchor](https://github.com/Sam-Wo/blocker-extension) (commitment-based site blocker).
+[Onco-Ward](https://github.com/Sam-Wo/onco-ward) (browser game that teaches cancer therapy by making each drug's mechanism the game mechanic; [play it](https://onco-ward.xyz)), [Calm Feed](https://github.com/Sam-Wo/calm-feed) (ragebait filter for social feeds), [Bookster](https://github.com/Sam-Wo/bookster) (LLM summaries and narration of public-domain books), [Anchor](https://github.com/Sam-Wo/blocker-extension) (commitment-based site blocker).
