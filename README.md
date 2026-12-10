@@ -20,6 +20,7 @@ I pre-register analyses where I can and publish the result either way.
 | [**Aegis**](https://github.com/Sam-Wo/aegis) | Target safety atlas for ADCs. Plots any surface protein across healthy-tissue cell types against proliferation, so targets on dividing cells in dose-limiting organs stand out. |
 | [**Tahoe-100M drug effect**](https://github.com/Sam-Wo/tahoe-100m-drug-effect) | Mines the Tahoe-100M perturbation atlas for drugs that shift surface-antigen expression, cross-referenced with drug sensitivity and normal-tissue safety. |
 | [**pplot**](https://github.com/Sam-Wo/pplot) | No-code plotting for bench scientists, fully client-side: dose-response fitting, Kaplan-Meier, volcano, PCA and slide-ready export. TypeScript. [Try it live](https://sam-wo.github.io/pplot/). |
+| [**ADC program management tool**](https://github.com/Sam-Wo/pm-tool) | One antibody-drug conjugate program on one page: draggable Gantt timeline, budget and burn, vendors, team and tasks, with Excel sync. Runs in the browser with invented example data. React. [Try it live](https://sam-wo.github.io/pm-tool/). |
 
 **In progress:** [cellpaint-encoder](https://github.com/Sam-Wo/cellpaint-encoder), a self-supervised ViT (DINO) for 5-channel Cell Painting images with a hand-written PyTorch training loop.
 
